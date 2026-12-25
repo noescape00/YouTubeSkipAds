@@ -7,8 +7,8 @@ Each yellow block shows the start and length of a sponsor message.
 
 ## Install a release in Chrome
 
-1. Open the [latest YTAds release](https://github.com/noescape00/ytads/releases/latest).
-2. Under **Assets**, download [YTAds.zip](https://github.com/noescape00/ytads/releases/latest/download/YTAds.zip).
+1. Open the [latest YTAds release](https://github.com/noescape00/YouTubeSkipAds/releases/latest).
+2. Under **Assets**, download [YTAds.zip](https://github.com/noescape00/YouTubeSkipAds/releases/latest/download/YTAds.zip).
 3. Extract the ZIP file to a permanent folder on your computer.
 4. In Chrome, open `chrome://extensions` and turn on **Developer mode**.
 5. Click **Load unpacked**.
