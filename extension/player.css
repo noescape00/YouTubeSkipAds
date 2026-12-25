@@ -1,0 +1,85 @@
+#movie_player .ytads-toggle.ytp-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: top;
+  min-width: 42px;
+  padding: 0;
+}
+
+#movie_player .ytads-toggle:focus-visible {
+  outline: 2px solid white;
+  outline-offset: -2px;
+  border-radius: 6px;
+}
+
+.ytads-toggle > span {
+  display: block;
+  position: relative;
+  width: 34px;
+  height: 18px;
+  border-radius: 10px;
+  background: #666;
+  box-shadow: 0 0 0 1px #ffffff50, 0 1px 3px #0006;
+  pointer-events: none;
+}
+
+.ytads-toggle > span::before,
+.ytads-toggle > span::after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  width: 14px;
+  height: 14px;
+  background: white;
+  border-radius: 50%;
+}
+
+.ytads-toggle > span::after {
+  background: #222;
+  border-radius: 0;
+  clip-path: polygon(27% 24%, 65% 50%, 27% 76%, 27% 24%, 67% 24%, 80% 24%, 80% 76%, 67% 76%, 67% 24%);
+}
+
+.ytads-toggle[aria-checked="true"] > span {
+  background: #ffda28;
+}
+
+.ytads-toggle[aria-checked="true"] > span::before,
+.ytads-toggle[aria-checked="true"] > span::after {
+  transform: translateX(16px);
+}
+
+.ytads-toggle[aria-checked="true"] > span::before {
+  background: #181818;
+}
+
+.ytads-toggle[aria-checked="true"] > span::after {
+  background: #ffda28;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ytads-toggle > span::before,
+  .ytads-toggle > span::after {
+    transition: transform 140ms ease;
+  }
+}
+
+#movie_player .ytads-markers {
+  position: absolute;
+  inset: 0;
+  z-index: 35;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ytads-markers > span {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 5px;
+  min-width: 2px;
+  background: #ffda28;
+  pointer-events: none;
+}
