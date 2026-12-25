@@ -2,8 +2,15 @@
 
 # YTAds
 
-YTAds marks sponsor messages in videos on the desktop YouTube watch page.
-Each yellow block shows the start and length of a sponsor message.
+YTAds automatically skips sponsor messages that creators include in YouTube videos.
+Yellow blocks on the timeline show where each message starts and ends.
+
+YTAds автоматически пропускает рекламу, которую авторы встраивают в ролики на YouTube.
+Жёлтые блоки на шкале времени показывают, где начинается и заканчивается каждая рекламная вставка.
+
+[Install in Chrome](#install-a-release-in-chrome) · [Установка в Chrome](#установка-в-chrome)
+
+![Плеер YouTube с четырьмя жёлтыми отметками рекламы на шкале времени и переключателем автопропуска слева от шестерёнки](assets/youtube-player.png)
 
 ## Install a release in Chrome
 
@@ -20,6 +27,27 @@ You do not need Node.js or an API key to use YTAds.
 
 To update YTAds, extract the new release to the same location and replace the old files.
 On `chrome://extensions`, click **Reload** on the YTAds card. Then reload your YouTube tabs.
+
+## Установка в Chrome
+
+1. Откройте [последний релиз YTAds](https://github.com/noescape00/YouTubeSkipAds/releases/latest).
+2. В разделе **Assets** скачайте архив [YTAds.zip](https://github.com/noescape00/YouTubeSkipAds/releases/latest/download/YTAds.zip).
+3. Распакуйте архив в папку, где будете хранить расширение.
+4. В Chrome откройте `chrome://extensions` и включите **Режим разработчика**.
+5. Нажмите **Загрузить распакованное расширение**.
+6. Выберите папку `extension` из распакованного архива. В ней должен быть файл `manifest.json`.
+7. Обновите открытые вкладки YouTube и запустите видео. Слева от шестерёнки появится жёлтый переключатель.
+
+Не удаляйте папку `extension`. Chrome загружает расширение из неё. Для работы YTAds не нужны Node.js и ключ API.
+
+**Автопропуск** включён по умолчанию. Нажмите на жёлтый переключатель, чтобы его отключить.
+Переключатель станет серым, а жёлтые блоки останутся на шкале времени.
+
+YTAds пропускает только те вставки, которые зрители отметили в [SponsorBlock](https://sponsor.ajay.app/).
+Рекламу, которую YouTube показывает отдельно, расширение не пропускает.
+
+**Чтобы обновить YTAds**, распакуйте новый архив в ту же папку с заменой файлов.
+На странице `chrome://extensions` нажмите значок перезагрузки на карточке YTAds. Затем обновите вкладки YouTube.
 
 ## Use the switch
 
